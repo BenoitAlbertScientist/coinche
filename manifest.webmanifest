@@ -1,0 +1,10 @@
+{
+  "name": "Coinche 3-3-2",
+  "short_name": "Coinche",
+  "start_url": "./", "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#154530",
+  "theme_color": "#0d2a1b",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
