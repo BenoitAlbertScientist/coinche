@@ -1,0 +1,23 @@
+{
+ "nom": "regles-matheux+estim+isdd+lire+normal",
+ "autres": "regles-matheux+estim+isdd+lire+normal",
+ "parties": 30,
+ "graine": 1000,
+ "date": "2026-12-05",
+ "stats": {
+  "deals": 313,
+  "played": 284,
+  "taken": 78,
+  "made": 42,
+  "partnerTaken": 68,
+  "avgContract": 108.85897435897436,
+  "pointsPerDeal": -34.436619718309856,
+  "coinches": 5,
+  "coinchesWon": 2,
+  "coinchedAgainst": 6,
+  "coinchedAgainstMade": 0,
+  "games": 30,
+  "gamesWon": 11,
+  "dealsPerGame": 10.433333333333334
+ }
+}

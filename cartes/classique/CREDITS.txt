@@ -1,0 +1,2 @@
+Têtes et As du style Classique : SVG-cards (portrait de Paris), David Bellot et contributeurs (Huub de Beer…),
+https://github.com/htdebeer/SVG-cards — licence LGPL 2.1 (voir LICENSE-LGPL.txt). Sprite SVG (cartes.svg) : seules les lettres J, Q, K sont remplacées par V, D, R.
