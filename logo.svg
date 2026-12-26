@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Logo Coinche : médaillon or, grand C, les quatre couleurs aux points cardinaux. -->
+  <defs>
+    <radialGradient id="fond" cx="50%" cy="40%" r="65%">
+      <stop offset="0" stop-color="#b3151b"/>
+      <stop offset="1" stop-color="#6e0b10"/>
+    </radialGradient>
+    <linearGradient id="or" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbe08a"/>
+      <stop offset=".5" stop-color="#d9a62e"/>
+      <stop offset="1" stop-color="#fbe08a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="url(#or)"/>
+  <circle cx="100" cy="100" r="86" fill="url(#fond)"/>
+  <circle cx="100" cy="100" r="80" fill="none" stroke="url(#or)" stroke-width="2" stroke-dasharray="2 5"/>
+  <!-- les quatre couleurs -->
+  <g fill="#fbe08a" font-family="Georgia, 'Times New Roman', serif" font-size="26" text-anchor="middle">
+    <text x="100" y="45">♠</text>
+    <text x="160" y="109">♥</text>
+    <text x="100" y="175">♦</text>
+    <text x="40" y="109">♣</text>
+  </g>
+  <!-- C -->
+  <path d="M128 72 A40 40 0 1 0 128 128" fill="none" stroke="url(#or)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M128 72 A40 40 0 1 0 128 128" fill="none" stroke="#fff4d6" stroke-width="5" stroke-linecap="round"/>
+</svg>
